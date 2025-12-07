@@ -1,0 +1,31 @@
+/* Fuente general para todo el sitio */
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Estilo personalizado para los enlaces del navbar */
+.navbar-nav .nav-link {
+  color: #5E87A3 !important; /* Color normal */
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.25s ease;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+}
+
+/* Hover: efecto al pasar el mouse */
+.navbar-nav .nav-link:hover {
+  color: #ffffff !important;
+  background-color: #80B64B !important;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Página activa (Home por defecto) */
+.navbar-nav .nav-link.active {
+  color: #ffffff !important;
+  background-color: #026634 !important;
+  font-weight: 700;
+  border-radius: 6px;
+}
